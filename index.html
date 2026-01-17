@@ -1,0 +1,153 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <input type="checkbox" id="theme" class="peer hidden">
+    <!-- Header -->
+    <header class="flex justify-between items-center py-4 px-6 shadow  peer-checked:bg-[#202C36] peer-checked:text-white transition p-10">
+        <h1 class="font-semibold text-[1.4rem]">Where in the world?</h1>
+        <div class="flex gap-4">
+            
+
+            <label for="theme" class="cursor-pointer inline-block"><img class="checked: group-active:bg-[#202C36]"
+                    src="./Group 3 (1).svg" alt="">
+            </label>
+            <p>Dark Mode</p>
+        </div>
+    </header>
+    <!-- Header -->
+
+    <!-- Main -->
+    <main class="min-h-screen peer-checked:bg-[#202C36] peer-checked:text-white transition p-10">
+
+        <section class="">
+
+            <div class="p-[40px] xl:flex xl:justify-between xl:items-center xl:mb-10">
+                <input type="text" placeholder="Search for a country"
+                    class="shadow text-xl text-white bg-transparent w-full py-[10px] pl-[30px] xl:w-1/3 xl:py-[15px] xl:rounded-md">
+                <div class="w-1/2 h-fit relative group xl:w-1/6">
+                    <button class="w-full text-left border-none shadow p-[10px] rounded mt-12 xl:mt-0 xl:pl-5">Filter by
+                        Region</button>
+                    <ul class="w-full bg-white absolute hidden group-hover:block cursor-pointer">
+                        <li class="p-2 hover:bg-gray-300">Africa</li>
+                        <li class="p-2 hover:bg-gray-300">America</li>
+                        <li class="p-2 hover:bg-gray-300">Asia</li>
+                        <li class="p-2 hover:bg-gray-300">Oceania</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="flex flex-col items-center gap-8 xl:grid xl:grid-cols-4 xl:justify-items-center xl:pb-14 xl:gap-x-0 xl:gap-y-16">
+
+                <div class="shadow-lg rounded-lg w-[60%] xl:w-[85%]">
+                    <img class="w-[100%]" src="./flag-germany.jpg" alt="">
+                    <div class="p-10">
+                        <h2 class="font-semibold text-2xl mb-4">Germany</h2>
+                        <div class="">
+                            <p><span class="font-medium">Population</span>: 81,770,9</p>
+                            <p><span class="font-medium">Region</span> Europe </p>
+                            <p> <span class="font-medium">Capital</span>: Berlin</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shadow-lg rounded w-[60%] xl:w-[85%]">
+                    <img class="w-[100%]" src="./flag-usa.png" alt="">
+                    <div class="p-10">
+                        <h2 class="font-semibold text-2xl mb-4">USA</h2>
+                        <div class="">
+                            <p><span class=" font-medium">Population</span>: 81,770,9</p>
+                            <p><span class=" font-medium">Region</span>Europe</p>
+                            <p><span class=" font-medium">Capital</span>: Berlin</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shadow-lg rounded w-[60%] xl:w-[85%]">
+                    <img class="w-[100%]" src="./flag-brazil.png" alt="">
+                    <div class="p-10">
+                        <h2 class="font-semibold text-2xl mb-4">Brazil</h2>
+                        <div class="">
+                            <p><span class="font-medium">Population</span>: 81,770,9</p>
+                            <p><span class="font-medium">Region</span> Europe </p>
+                            <p> <span class="font-medium">Capital</span>: Berlin</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shadow-lg rounded w-[60%] xl:w-[85%]">
+                    <img class="w-[100%]" src="./1280px-Flag_of_Germany.svg.png" alt="">
+                    <div class="p-10">
+                        <h2 class="font-semibold text-2xl mb-4">Iceland</h2>
+                        <div class="">
+                            <p><span class="font-medium">Population</span>: 81,770,9</p>
+                            <p><span class="font-medium">Region</span> Europe </p>
+                            <p> <span class="font-medium">Capital</span>: Berlin</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shadow-lg rounded w-[60%] xl:w-[85%]">
+                    <img class="w-[100%]" src="./1280px-Flag_of_Germany.svg (1).png" alt="">
+                    <div class="p-10">
+                        <h2 class="font-semibold text-2xl mb-4">Afghanistan</h2>
+                        <div class="">
+                            <p><span class="font-medium">Population</span>: 81,770,9</p>
+                            <p><span class="font-medium">Region</span> Europe </p>
+                            <p> <span class="font-medium">Capital</span>: Berlin</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shadow-lg rounded w-[60%] xl:w-[85%]">
+                    <img class="w-[100%]" src="./1280px-Flag_of_Germany.svg (2).png" alt="">
+                    <div class="p-10">
+                        <h2 class="font-semibold text-2xl mb-4">Åland Islands</h2>
+                        <div class="">
+                            <p><span class="font-medium">Population</span>: 81,770,9</p>
+                            <p><span class="font-medium">Region</span> Europe </p>
+                            <p> <span class="font-medium">Capital</span>: Berlin</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shadow-lg rounded w-[60%] xl:w-[85%]">
+                    <img class="w-[100%]" src="./1280px-Flag_of_Germany.svg (3).png" alt="">
+                    <div class="p-10">
+                        <h2 class="font-semibold text-2xl mb-4">Albania</h2>
+                        <div class="">
+                            <p><span class="font-medium">Population</span>: 81,770,9</p>
+                            <p><span class="font-medium">Region</span> Europe </p>
+                            <p><span class="font-medium">Capital</span>: Berlin</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shadow-lg rounded w-[60%] xl:w-[85%]">
+                    <img class="w-[100%]" src="./1280px-Flag_of_Germany.svg (4).png" alt="">
+                    <div class="p-10">
+                        <h2 class="font-semibold text-2xl mb-4">Algeria</h2>
+                        <div class="">
+                            <p><span class="font-medium">Population</span>: 81,770,9</p>
+                            <p><span class="font-medium">Region</span> Europe </p>
+                            <p> <span class="font-medium">Capital</span>: Berlin</p>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </section>
+    </main>
+
+
+</body>
+
+</html>
